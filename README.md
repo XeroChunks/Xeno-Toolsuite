@@ -1,6 +1,6 @@
 # Xeno-Toolsuite
 
-Linux ports of Garry's Mod tools such as WorkshopDL and Crowbar.
+Merged Crowbar and WorkShopDL into one app for Linux
 
 ## License
 
